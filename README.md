@@ -58,36 +58,28 @@ Certificate IDs:
 - CERT-0001 — Valid
 - CERT-0002 — Revoked
 
-Screenshots
+## Screenshots
 
-1. Home Page
+### 1. Home Page
+![Home Page](home.png)
 
-"Home Page" (home.png)
+### 2. Request Certificate
+![Request Certificate](request.png)
 
-2. Request Certificate
+### 3. Track Application
+![Track Application](track.png)
 
-"Request Certificate" (request.png)
+### 4. Verify Certificate
+![Verify Certificate](verify.png)
 
-3. Track Application
+### 5. Admin Login
+![Admin Login](admin-login.png)
 
-"Track Application" (track.png)
+### 6. Admin Applications
+![Admin Applications](admin-applications.png)
 
-4. Verify Certificate
-
-"Verify Certificate" (verify.png)
-
-5. Admin Login
-
-"Admin Login" (admin-login.png)
-
-6. Admin Applications
-
-"Admin Applications" (admin-applications.png)
-
-7. Admin Certificates
-
-"Admin Certificates" (admin-certificates.png)
-
+### 7. Admin Certificates
+![Admin Certificates](admin-certificates.png)
 Project Structure
 
 ELEVATE-SDE-TASK-2/
