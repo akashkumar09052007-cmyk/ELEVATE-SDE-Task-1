@@ -1,65 +1,131 @@
-# ELEVATE-SDE-Task-2 — CivilVault
+ELEVATE-SDE-Task-2 — CredVault
 
-**CivilVault** — Simplifying Certificate Issuance & Verification Platform.
+Certificate Issuing & Verification Platform
 
-Frontend prototype for a digital certificate platform where citizens can request a certificate, track their application and verify a certificate, and an admin can manage applications and certificates.
+CredVault is a frontend prototype of a digital certificate issuing and verification platform. Citizens can request certificates, track their applications, and verify certificates. Admins can manage applications and issued certificates.
 
-> Frontend only. Dummy data is used (no backend / database). Data is kept in the browser's localStorage so changes survive a refresh.
+Live Demo
 
-## Tech Stack
-- React 18 + Vite
-- React Router v6
-- Plain CSS
+"Open CredVault Website" (https://akashkumar09052007-cmyk.github.io/ELEVATE-SDE-TASK-2/)
 
-## How to Run
-Requirement: [Node.js](https://nodejs.org) 18 or newer.
+Tech Stack
 
-```bash
-npm install
-npm run dev
-```
-Open **http://localhost:5173** in the browser.
+- HTML5
+- CSS3
+- JavaScript (Vanilla JavaScript)
+- GitHub Pages
 
-## Pages
-| Route | Page |
-|---|---|
-| `/` | Home: title, tagline, 3 buttons |
-| `/request` | Request Certificate form (Name, Phone, Gender, City, State) → gives Application ID |
-| `/track` | Track Application by Application ID |
-| `/verify` | Verify Certificate by Certificate ID |
-| `/admin/login` | Admin Login (username `admin`, password `admin`) |
-| `/admin/applications` | All applications with Issue / Reject actions |
-| `/admin/certificates` | All certificates with Revoke action |
+Features
 
-## Test Data
-- Application IDs: `IAPP-0001` to `IAPP-0005`
-- Certificate IDs: `CERT-0001` (Valid), `CERT-0002` (Revoked)
-- Admin: `admin` / `admin`
+- Home page with navigation.
+- Certificate request form with basic validation.
+- Automatic Application ID generation.
+- Application tracking by Application ID.
+- Public certificate verification by Certificate ID.
+- Admin login with demo credentials.
+- Admin application management.
+- Issue and Reject application actions.
+- Certificate management.
+- Revoke issued certificates.
+- Dummy data for frontend demonstration.
 
-## Demo Flow
-1. Request a certificate → note the Application ID (e.g. `IAPP-0006`)
-2. Track it → status **Pending**
-3. Admin login → Applications → **Issue** → a certificate (e.g. `CERT-0003`) is created
-4. Verify `CERT-0003` → **Valid**
-5. Admin → Certificates → **Revoke** → verify again → **Revoked**
+Pages
 
-## Project Structure
-```
-src/
-  components/   Navbar, ProtectedRoute, StatusBadge
-  context/      DataContext (state + actions)
-  data/         dummyData.js, states.js
-  pages/        7 pages
-  App.jsx, main.jsx, index.css
-```
+Route| Page
+"/"| Home
+"#/request"| Request Certificate
+"#/track"| Track Application
+"#/verify"| Verify Certificate
+"#/admin-login"| Admin Login
+"#/admin-applications"| Applications
+"#/admin-certificates"| Certificates
 
-## Screenshots
-Add screenshots to a `screenshots/` folder and link them here:
+Admin Login
 
-![Home](home.png)
-![Request Certificate](request.png)
-![Track Application](track.png)
-![Verify Certificate](verify.png)
-![Admin Login](admin-login.png)
-![Admin Applications](admin-applications.png)
-![Admin Certificates](admin-certificates.png)
+- Username: admin
+- Password: admin
+
+Demo Data
+
+Application IDs:
+
+- APP-0001
+- APP-0002
+- APP-0003
+
+Certificate IDs:
+
+- CERT-0001 — Valid
+- CERT-0002 — Revoked
+
+Screenshots
+
+1. Home Page
+
+"Home Page" (home.png)
+
+2. Request Certificate
+
+"Request Certificate" (request.png)
+
+3. Track Application
+
+"Track Application" (track.png)
+
+4. Verify Certificate
+
+"Verify Certificate" (verify.png)
+
+5. Admin Login
+
+"Admin Login" (admin-login.png)
+
+6. Admin Applications
+
+"Admin Applications" (admin-applications.png)
+
+7. Admin Certificates
+
+"Admin Certificates" (admin-certificates.png)
+
+Project Structure
+
+ELEVATE-SDE-TASK-2/
+│
+├── index.html
+├── style.css
+├── script.js
+├── README.md
+│
+├── home.png
+├── request.png
+├── track.png
+├── verify.png
+├── admin-login.png
+├── admin-applications.png
+└── admin-certificates.png
+
+How to Run
+
+1. Download or clone this repository.
+2. Open the project folder.
+3. Open "index.html" in a web browser.
+
+No backend or database is required.
+
+Data Handling
+
+This project currently uses in-memory JavaScript dummy data. Data changes are temporary and may reset when the page is refreshed.
+
+Future Scope
+
+- Backend and database integration.
+- Secure admin authentication.
+- Permanent application storage.
+- Digital certificate generation and download.
+
+Internship Task
+
+Program: ELEVATE SDE Internship
+Task: Task 2 — Frontend Development
+Project: Certificate Issuing & Verification Platform
