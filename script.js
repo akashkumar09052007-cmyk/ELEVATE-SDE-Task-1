@@ -6,9 +6,9 @@ var applications = [
 ];
 
 var certificates = [
-    { id: "CERT-0001", name: "Priya Das", phone: "9123456780", city: "Mumbai", state: "Maharashtra", issued: "2026-11-22", status: "Valid" },
-    { id: "CERT-0002", name: "Sneha Roy", phone: "9000011111", city: "Pune", state: "Maharashtra", issued: "2026-10-05", status: "Revoked" }
-];
+    { id: "CERT-0001",name: "Rahul Sharma", phone: "9876543210", gender: "Male", city: "Kolkata", state: "West Bengal", status: "Pending", date: "2026-12-01" },
+    { id: "CERT-0002", name:  name: "Priya Das", phone: "9123456780", gender: "Female", city: "Mumbai", state: "Maharashtra", status: "Approved", date: "2026-11-20" },
+
 
 var states = ["Andhra Pradesh", "Arunachal Pradesh", "Assam", "Bihar", "Chhattisgarh", "Goa", "Gujarat", "Haryana", "Himachal Pradesh", "Jharkhand", "Karnataka", "Kerala", "Madhya Pradesh", "Maharashtra", "Manipur", "Meghalaya", "Mizoram", "Nagaland", "Odisha", "Punjab", "Rajasthan", "Sikkim", "Tamil Nadu", "Telangana", "Tripura", "Uttar Pradesh", "Uttarakhand", "West Bengal", "Andaman and Nicobar Islands", "Chandigarh", "Dadra and Nagar Haveli and Daman and Diu", "Delhi", "Jammu and Kashmir", "Ladakh", "Lakshadweep", "Puducherry"];
 
